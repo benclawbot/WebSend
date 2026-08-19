@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/websend-banner.svg" alt="WebSend" width="100%" />
+</p>
+
 # WebSend
 
 **Private, two-way file transfer for devices on the same network.**
