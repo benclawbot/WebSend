@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/websend-banner.svg" alt="WebSend" width="100%" />
+  <img src="assets/project-house-creative-hero.webp" alt="WebSend" width="100%" />
 </p>
 
 # WebSend
